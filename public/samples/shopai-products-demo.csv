@@ -1,0 +1,9 @@
+name,sku,barcode,category,brand,description,purchase_price,selling_price,tax_percentage,unit,min_stock,stock
+Assam Gold Tea 500g,SKU-TEA-500,8901030750011,Beverages,Tata Tea,Premium Assam loose leaf tea pack,185,240,5,pack,10,45
+Basmati Rice 5kg,SKU-RICE-5KG,8901030750028,Staples & Grains,India Gate,Aged classic basmati rice 5kg bag,460,575,5,pack,8,30
+Hand Sanitizer 200ml,SKU-SAN-200,8901030750035,Personal Care,Dettol,70% alcohol instant hand sanitizer,72,99,18,pcs,15,60
+Extra Virgin Olive Oil 1L,SKU-OIL-1L,8901030750042,Cooking Oils,Figaro,Cold pressed extra virgin olive oil,690,899,5,ltr,5,18
+Whole Wheat Atta 10kg,SKU-ATTA-10KG,8901030750059,Staples & Grains,Aashirvaad,Chakki fresh whole wheat flour,340,420,0,pack,10,40
+Arabica Instant Coffee 100g,SKU-COF-100,8901030750066,Beverages,Nescafe,Freeze dried 100% arabica coffee jar,210,285,18,pcs,12,35
+Dishwash Liquid Gel 750ml,SKU-DISH-750,8901030750073,Household,Vim,Lemon concentrated dishwashing gel,115,155,18,pcs,10,50
+Almond Roasted Pack 250g,SKU-ALM-250,8901030750080,Snacks & Dry Fruits,Happilo,California roasted salted almonds,245,325,12,pack,6,25
